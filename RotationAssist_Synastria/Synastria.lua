@@ -46,6 +46,7 @@ RA:AddRuneCosts({
 	["Mark of Frost"] = { frost = 1 },
 })
 
--- The burst of target changes the hold makes just after a perk-changed spell (Curse of Agony with Bane, Hunger For
--- Blood with Improved Hunger for Blood) is cast disconnects the player.
-if RA.SetGcdHoldDefault then RA:SetGcdHoldDefault(false) end
+-- Bursts of target changes disconnect the player, and without macro flags the hold clears the target for every line
+-- on presses during the global cooldown. With flags (the launcher's Extended Macro API) the hold changes no target,
+-- so the base's default stays.
+if RA.SetGcdHoldDefault and type(SetMacroFlag) ~= "function" then RA:SetGcdHoldDefault(false) end
