@@ -50,3 +50,4 @@ RA:AddRuneCosts({
 -- on presses during the global cooldown. With flags (the launcher's Extended Macro API) the hold changes no target,
 -- so the base's default stays.
 if RA.SetGcdHoldDefault and type(SetMacroFlag) ~= "function" then RA:SetGcdHoldDefault(false) end
+if RA.SetMacroFlagsName then RA:SetMacroFlagsName("Extended Macro API") end
