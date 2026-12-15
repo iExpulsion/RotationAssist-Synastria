@@ -51,3 +51,9 @@ RA:AddRuneCosts({
 -- so the base's default stays.
 if RA.SetGcdHoldDefault and type(SetMacroFlag) ~= "function" then RA:SetGcdHoldDefault(false) end
 if RA.SetMacroFlagsName then RA:SetMacroFlagsName("Extended Macro API") end
+-- Wait for It would clear the target for every line it holds, so here it holds lines only with flags, and settings
+-- that clear the target say so while the launcher patch is off.
+if RA.SetWaitNeedsFlags then RA:SetWaitNeedsFlags(true) end
+if RA.SetClearWarning then
+	RA:SetClearWarning("Can disconnect you without the Extended Macro API.")
+end
