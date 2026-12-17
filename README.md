@@ -12,6 +12,9 @@ differently.
    it into `World of Warcraft\Interface\AddOns`, next to the `RotationAssist` folder.
 3. Restart the game.
 
+Report problems on [Rotation Assist's issues](https://github.com/iExpulsion/RotationAssist/issues), the module's
+included.
+
 ## What's Changed
 
 - **Both Classes.** Rotations are made for, grouped by and matched to all of your character's classes, not just
