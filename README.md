@@ -1,5 +1,7 @@
 # Rotation Assist: Synastria
 
+![Rotation Assist + Synastria: what the module adds](docs/images/promo.svg)
+
 Synastria's changes for [Rotation Assist](https://github.com/iExpulsion/RotationAssist), the one-button rotation
 addon for WoW 3.3.5a. Rotation Assist only knows stock 3.3.5a; this module tells it what Synastria does
 differently.
